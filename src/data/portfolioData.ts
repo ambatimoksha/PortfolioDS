@@ -48,7 +48,7 @@ export const personalInfo: PersonalInfo = {
   photoUrl: null,
   resumeUrl: '/resume/Ambati_Moksha_Resume.pdf',
   resumeFileName: 'Ambati_Moksha_Resume.pdf',
-  portfolioUrl: 'https://portfolio-one-weld-57.vercel.app/',
+  portfolioUrl: 'https://portfoliods-beta.vercel.app',
   contactFormEndpoint: import.meta.env.VITE_FORMSPREE_ENDPOINT || '',
   socials: {
     github: 'https://github.com/ambatimoksha',
